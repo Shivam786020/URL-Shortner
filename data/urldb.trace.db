@@ -1,0 +1,8 @@
+2026-12-07 14:34:25.034851+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "[*]ORIGINAL_URL\0009SHORT_CODE\000d\000ahttps://www.google.com"; SQL statement:
+ORIGINAL_URL	SHORT_CODE
+https://www.google.com [42000-232]
+2026-12-07 14:35:21.763384+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "SELECT ID, ORIGINAL_URL, SHORT_CODE, ACTIVE\000d\000a[*]10FROM URLS"; SQL statement:
+SELECT ID, ORIGINAL_URL, SHORT_CODE, ACTIVE
+10FROM URLS [42000-232]
